@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Music Downloader</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>YouTube Music Downloader</h1>
+            <p>Download your favorite music from YouTube</p>
+        </header>
+
+        <main>
+            <div class="download-form">
+                <div class="input-group">
+                    <label for="youtube-url">YouTube URL (Video or Playlist)</label>
+                    <input type="text" id="youtube-url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off">
+                </div>
+                
+                <div class="button-group">
+                    <button id="download-btn" class="primary-btn">Download</button>
+                    <button id="clear-btn" class="secondary-btn">Clear</button>
+                </div>
+            </div>
+
+            <div class="status-container">
+                <div id="status-message" class="hidden"></div>
+                <div id="progress-container" class="hidden">
+                    <div class="progress-bar">
+                        <div id="progress-fill"></div>
+                    </div>
+                    <div id="progress-text">Processing...</div>
+                </div>
+            </div>
+
+            <div id="results-container" class="hidden">
+                <h2>Download Results</h2>
+                <div id="results-list"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with yt-dlp | &copy; 2025</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
